@@ -1,0 +1,5 @@
+import { LoginScreen } from "@/components/screens/login";
+
+export default function Page() {
+  return <LoginScreen />;
+}
